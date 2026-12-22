@@ -134,9 +134,6 @@ These findings describe associations and do not establish causal effects.
 - Promotion comparisons cannot establish causation.
 - The validation period was also used for model selection.
 
-## References
-
-See [References](docs/REFERENCES.md) and [Project Documentation](docs/PROJECT_DOCUMENTATION.md).
 
 ## Author
 
